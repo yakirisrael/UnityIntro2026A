@@ -205,7 +205,7 @@ GameObject:
   - component: {fileID: 314929998}
   - component: {fileID: 314929999}
   m_Layer: 5
-  m_Name: HealthBAr
+  m_Name: HealthBar
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1039,6 +1039,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::HUD
   score: 70
   scoreTxt: {fileID: 722715246}
+  healthBar: {fileID: 314929999}
 --- !u!1 &989814353
 GameObject:
   m_ObjectHideFlags: 0
