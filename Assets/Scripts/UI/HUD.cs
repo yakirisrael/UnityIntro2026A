@@ -22,8 +22,5 @@ public class HUD : MonoBehaviour
         scoreTxt.text = "Score: " + score;
     }
 
-    public void QuitButtonClicked()
-    {
-        EditorApplication.isPlaying = false;
-    }
+
 }
